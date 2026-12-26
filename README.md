@@ -11,7 +11,7 @@ Working toward network architecture. I compare more than one way to solve a prob
 - **Monitoring:** Zabbix
 
 ### Projects
-- [ccna-lablets](https://github.com/billyd-infra/ccna-lablets): CCNA practice labs
+- **[CCNA Lablets](https://billyd-infra.github.io/ccna-lablets/)**: a Cisco command-line simulator that runs in your browser and grades your work. Any correct solution passes. ([code](https://github.com/billyd-infra/ccna-lablets))
 - Portfolio of network problems and design choices: coming soon
 
 ### Connect
