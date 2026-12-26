@@ -7,7 +7,7 @@ Working toward network architecture. I compare more than one way to solve a prob
 ### What I work with
 - **Routing:** BGP, OSPF, static routes
 - **Platforms:** Cisco, Palo Alto, Cato SD-WAN
-- **Cloud:** Azure private endpoints, with more in the lab
+- **Cloud:** Azure private endpoints
 - **Monitoring:** Zabbix
 
 ### Projects
