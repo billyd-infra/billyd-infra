@@ -1,12 +1,13 @@
 # Hello, I'm Billy
 
-**Senior network engineer working toward network architecture and cloud, with security in every design.**
+**Senior Infrastructure Engineer | Network, Cloud & Security**
 
-I like finding more than one way to solve a problem, then choosing by speed, security and upkeep.
+Working toward network architecture. I compare more than one way to solve a problem, then choose by speed, security and upkeep.
 
 ### What I work with
 - **Routing:** BGP, OSPF, static routes
 - **Platforms:** Cisco, Palo Alto, Cato SD-WAN
+- **Cloud:** Azure private endpoints, with more in the lab
 - **Monitoring:** Zabbix
 
 ### Projects
