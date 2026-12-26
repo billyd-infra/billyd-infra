@@ -1,6 +1,6 @@
 # Hello, I'm Billy
 
-**Senior Infrastructure Engineer | Network, Cloud & Security**
+**Senior Enterprise Engineer | Network, Cloud & Security**
 
 Working toward network architecture. I compare more than one way to solve a problem, then choose by speed, security and upkeep.
 
